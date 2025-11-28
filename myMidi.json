@@ -1,0 +1,1055 @@
+{
+  "header": {
+    "keySignatures": [
+      {
+        "key": "A",
+        "scale": "major",
+        "ticks": 0
+      },
+      {
+        "key": "A",
+        "scale": "major",
+        "ticks": 0
+      }
+    ],
+    "meta": [],
+    "name": "Dreamy Bells",
+    "ppq": 480,
+    "tempos": [
+      {
+        "bpm": 110.9999056500802,
+        "ticks": 0
+      },
+      {
+        "bpm": 110.9999056500802,
+        "ticks": 13440
+      }
+    ],
+    "timeSignatures": [
+      {
+        "ticks": 0,
+        "timeSignature": [4, 4],
+        "measures": 0
+      },
+      {
+        "ticks": 0,
+        "timeSignature": [4, 4],
+        "measures": 0
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "channel": 0,
+      "controlChanges": {
+        "1": [
+          {
+            "number": 1,
+            "ticks": 231,
+            "time": 0.26013535625,
+            "value": 0
+          }
+        ]
+      },
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "Dreamy Bells",
+      "notes": [
+        {
+          "duration": 0.2702705,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 0,
+          "time": 0,
+          "velocity": 0.7874015748031497
+        }
+      ],
+      "endOfTrackTicks": 15360
+    },
+    {
+      "channel": 14,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705,
+          "durationTicks": 240,
+          "midi": 88,
+          "name": "E6",
+          "ticks": 240,
+          "time": 0.2702705,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 7440,
+          "time": 8.3783855,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 15120,
+          "time": 17.027041500000003,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 15,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000001,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 720,
+          "time": 0.8108115,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 88,
+          "name": "E6",
+          "ticks": 7920,
+          "time": 8.918926500000001,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 1,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999986,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 1200,
+          "time": 1.3513525000000002,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 8400,
+          "time": 9.4594675,
+          "velocity": 0.6062992125984252
+        }
+      ]
+    },
+    {
+      "channel": 2,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000001,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 1680,
+          "time": 1.8918935000000001,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 8880,
+          "time": 10.000008500000002,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 3,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000001,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 2160,
+          "time": 2.4324345000000003,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 9360,
+          "time": 10.540549500000001,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 4,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999964,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 2640,
+          "time": 2.9729755000000004,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 9840,
+          "time": 11.0810905,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 5,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000001,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 3120,
+          "time": 3.5135165,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 10320,
+          "time": 11.621631500000001,
+          "velocity": 0.5984251968503937
+        }
+      ]
+    },
+    {
+      "channel": 7,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999964,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 3600,
+          "time": 4.054057500000001,
+          "velocity": 0.4881889763779528
+        },
+        {
+          "duration": 0.26914437291666715,
+          "durationTicks": 239,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 10800,
+          "time": 12.1621725,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 6,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 4080,
+          "time": 4.5945985,
+          "velocity": 0.49606299212598426
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 11280,
+          "time": 12.702713500000002,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 9,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "drums",
+        "number": 0,
+        "name": "standard kit"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 4560,
+          "time": 5.1351395,
+          "velocity": 0.48031496062992124
+        },
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 11760,
+          "time": 13.2432545,
+          "velocity": 0.5748031496062992
+        }
+      ]
+    },
+    {
+      "channel": 8,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 5040,
+          "time": 5.6756805,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 12240,
+          "time": 13.783795500000002,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 10,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999964,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 5520,
+          "time": 6.2162215000000005,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 12720,
+          "time": 14.324336500000001,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 11,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999964,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 6000,
+          "time": 6.756762500000001,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.5405409999999993,
+          "durationTicks": 480,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 13200,
+          "time": 14.864877500000002,
+          "velocity": 0.5354330708661418
+        }
+      ]
+    },
+    {
+      "channel": 12,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999964,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 6480,
+          "time": 7.297303500000001,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 14160,
+          "time": 15.9459595,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 13,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000005,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 6960,
+          "time": 7.837844500000001,
+          "velocity": 0.49606299212598426
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 14640,
+          "time": 16.486500500000002,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 0,
+      "controlChanges": {
+        "1": [
+          {
+            "number": 1,
+            "ticks": 15591,
+            "time": 17.55744735625,
+            "value": 0
+          }
+        ]
+      },
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "Dreamy Bells",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 15360,
+          "time": 17.297312,
+          "velocity": 0.7874015748031497
+        }
+      ],
+      "endOfTrackTicks": 30720
+    },
+    {
+      "channel": 14,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 88,
+          "name": "E6",
+          "ticks": 15600,
+          "time": 17.5675825,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 22800,
+          "time": 25.675697500000002,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 30480,
+          "time": 34.3243535,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 15,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 16080,
+          "time": 18.1081235,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 88,
+          "name": "E6",
+          "ticks": 23280,
+          "time": 26.216238500000003,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 1,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 16560,
+          "time": 18.648664500000002,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 23760,
+          "time": 26.7567795,
+          "velocity": 0.6062992125984252
+        }
+      ]
+    },
+    {
+      "channel": 2,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 17040,
+          "time": 19.1892055,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 24240,
+          "time": 27.2973205,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 3,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 17520,
+          "time": 19.7297465,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 24720,
+          "time": 27.837861500000002,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 4,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 18000,
+          "time": 20.270287500000002,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 86,
+          "name": "D6",
+          "ticks": 25200,
+          "time": 28.3784025,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 5,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 18480,
+          "time": 20.8108285,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702704999999952,
+          "durationTicks": 240,
+          "midi": 85,
+          "name": "C#6",
+          "ticks": 25680,
+          "time": 28.918943500000005,
+          "velocity": 0.5984251968503937
+        }
+      ]
+    },
+    {
+      "channel": 7,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 18960,
+          "time": 21.3513695,
+          "velocity": 0.4881889763779528
+        },
+        {
+          "duration": 0.2691443729166636,
+          "durationTicks": 239,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 26160,
+          "time": 29.459484500000002,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 6,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 19440,
+          "time": 21.8919105,
+          "velocity": 0.49606299212598426
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 26640,
+          "time": 30.000025500000003,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 9,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "drums",
+        "number": 0,
+        "name": "standard kit"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 19920,
+          "time": 22.432451500000003,
+          "velocity": 0.48031496062992124
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 27120,
+          "time": 30.540566500000004,
+          "velocity": 0.5748031496062992
+        }
+      ]
+    },
+    {
+      "channel": 8,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 20400,
+          "time": 22.972992500000004,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 27600,
+          "time": 31.0811075,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 10,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 20880,
+          "time": 23.5135335,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 78,
+          "name": "F#5",
+          "ticks": 28080,
+          "time": 31.621648500000003,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 11,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 21360,
+          "time": 24.054074500000002,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.5405409999999975,
+          "durationTicks": 480,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 28560,
+          "time": 32.162189500000004,
+          "velocity": 0.5354330708661418
+        }
+      ]
+    },
+    {
+      "channel": 12,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.27027049999999875,
+          "durationTicks": 240,
+          "midi": 81,
+          "name": "A5",
+          "ticks": 21840,
+          "time": 24.594615500000003,
+          "velocity": 0.47244094488188976
+        },
+        {
+          "duration": 0.2702704999999952,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 29520,
+          "time": 33.243271500000006,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    },
+    {
+      "channel": 13,
+      "controlChanges": {},
+      "pitchBends": [],
+      "instrument": {
+        "family": "piano",
+        "number": 0,
+        "name": "acoustic grand piano"
+      },
+      "name": "",
+      "notes": [
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 83,
+          "name": "B5",
+          "ticks": 22320,
+          "time": 25.1351565,
+          "velocity": 0.49606299212598426
+        },
+        {
+          "duration": 0.2702705000000023,
+          "durationTicks": 240,
+          "midi": 80,
+          "name": "G#5",
+          "ticks": 30000,
+          "time": 33.7838125,
+          "velocity": 0.47244094488188976
+        }
+      ]
+    }
+  ]
+}
